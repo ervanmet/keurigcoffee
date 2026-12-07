@@ -1,0 +1,62 @@
+[
+  {
+    "id": 1,
+    "name": "Keurig K-Mini",
+    "price": 59.99,
+    "image": "./images/k-mini.jpg"
+  },
+  {
+    "id": 2,
+    "name": "Keurig K-Express",
+    "price": 89.99,
+    "image": "./images/k-express.jpg"
+  },
+  {
+    "id": 3,
+    "name": "Keurig K-Classic",
+    "price": 99.99,
+    "image": "./images/k-classic.jpg"
+  },
+  {
+    "id": 4,
+    "name": "Keurig K-Slim",
+    "price": 109.99,
+    "image": "./images/k-slim.jpg"
+  },
+  {
+    "id": 5,
+    "name": "Keurig K-Elite",
+    "price": 149.99,
+    "image": "./images/k-elite.jpg"
+  },
+  {
+    "id": 6,
+    "name": "Keurig K-Supreme",
+    "price": 129.99,
+    "image": "./images/k-supreme.jpg"
+  },
+  {
+    "id": 7,
+    "name": "Keurig K-Supreme Plus",
+    "price": 169.99,
+    "image": "./images/k-supreme-plus.jpg"
+  },
+  {
+    "id": 8,
+    "name": "Keurig K-Duo",
+    "price": 189.99,
+    "image": "./images/k-duo.jpg"
+  },
+  {
+    "id": 9,
+    "name": "Keurig K-Cafe",
+    "price": 199.99,
+    "image": "./images/k-cafe.jpg"
+  },
+  {
+    "id": 10,
+    "name": "Keurig K-Duo Plus",
+    "price": 229.99,
+    "image": "./images/k-duo-plus.jpg"
+  }
+]
